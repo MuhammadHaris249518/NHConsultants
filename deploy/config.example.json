@@ -1,0 +1,7 @@
+{
+  "host": "127.0.0.1",
+  "port": 4780,
+  "dataDir": "D:\\NHEC_Data",
+  "backupDir": "D:\\NHEC_Backup",
+  "logLevel": "info"
+}

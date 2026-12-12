@@ -1,0 +1,34 @@
+{
+  "name": "@nhec/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/main.js",
+  "scripts": {
+    "dev": "tsc -p tsconfig.json && node dist/main.js",
+    "build": "tsc -p tsconfig.json && node -e \"require('node:fs').mkdirSync('dist/db/migrations',{recursive:true}); for(const f of require('node:fs').readdirSync('src/db/migrations').filter(x=>x.endsWith('.sql'))) require('node:fs').copyFileSync('src/db/migrations/'+f,'dist/db/migrations/'+f)\"",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/multipart": "^10.1.10",
+    "@fastify/static": "^8.3.0",
+    "@nhec/shared": "1.0.0",
+    "archiver": "^8.0.0",
+    "argon2": "^0.45.2",
+    "better-sqlite3": "^13.2.0",
+    "chokidar": "^6.0.1",
+    "exceljs": "^4.4.0",
+    "fastify": "^5.6.1",
+    "jszip": "^3.10.2",
+    "pdfmake": "^0.3.16",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/archiver": "^8.0.0",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.18.12",
+    "@types/pdfmake": "^0.3.6",
+    "vitest": "^3.2.4"
+  }
+}

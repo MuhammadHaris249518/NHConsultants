@@ -1,0 +1,342 @@
+:root {
+  font-family: SegamUI, Tahoma, Arial, sans-serif;
+  color: #172033;
+  background: #eef2f7;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.card {
+  width: min(620px, 100%);
+  padding: 32px;
+  border: 1px solid #d7deea;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 12px 36px rgb(34 54 84 / 10%);
+}
+
+h1 {
+  margin-top: 0;
+  color: #174c78;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 8px;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: #eef2f7;
+}
+
+.topbar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background: #174c78;
+  color: white;
+}
+
+.topbar div {
+  display: flex;
+  gap: 8px;
+}
+
+.link-button {
+  width: auto;
+  background: transparent;
+  border: 1px solid rgb(255 255 255 / 50%);
+}
+
+.form-card,
+.content {
+  box-sizing: border-box;
+}
+
+.form-card label {
+  display: grid;
+  gap: 6px;
+  margin: 14px 0;
+  font-weight: 700;
+}
+
+input,
+select {
+  height: 42px;
+  border: 1px solid #bdc8d8;
+  border-radius: 6px;
+  padding: 0 10px;
+  box-sizing: border-box;
+  background: white;
+  font: inherit;
+}
+
+button {
+  width: 100%;
+  height: 42px;
+  border: 0;
+  border-radius: 6px;
+  background: #174c78;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.error {
+  color: #9d1c1c;
+}
+
+.content {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 10px;
+}
+
+.inline-form {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, 1fr)) 100px auto;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dynamic-form fieldset {
+  border: 1px solid #d7deea;
+  border-radius: 8px;
+  margin: 16px 0;
+  padding: 16px;
+}
+
+.dynamic-form fieldset label {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.dynamic-form textarea {
+  min-height: 72px;
+  border: 1px solid #bdc8d8;
+  border-radius: 6px;
+  padding: 8px;
+  font: inherit;
+}
+
+.internal-fields {
+  border-style: dashed;
+  background: #fffaf0;
+}
+
+.students-page {
+  max-width: 1180px;
+}
+
+.student-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 20px;
+}
+
+.student-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+}
+
+.student-list button {
+  display: grid;
+  gap: 4px;
+  height: auto;
+  min-height: 52px;
+  margin: 4px 0;
+  text-align: left;
+  background: #edf3f8;
+  color: #172033;
+}
+
+.masked-values {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.masked-values button,
+.danger,
+.conflict button {
+  width: auto;
+  padding: 0 12px;
+}
+
+.conflict {
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #c98a2c;
+  background: #fff7e6;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.documents-panel {
+  margin-top: 24px;
+  border-top: 1px solid #dde4ee;
+  padding-top: 16px;
+}
+
+.document-upload {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) 220px 160px;
+  gap: 8px;
+  align-items: center;
+}
+
+.document-checklist {
+  padding-left: 18px;
+  line-height: 1.8;
+}
+
+.document-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.document-grid article {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid #d7deea;
+  border-radius: 8px;
+}
+
+.applications-page {
+  max-width: 1180px;
+}
+
+.application-form,
+.application-filters {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.application-layout {
+  display: grid;
+  grid-template-columns: minmax(520px, 1fr) 340px;
+  gap: 16px;
+}
+
+.application-layout tbody tr {
+  cursor: pointer;
+}
+
+.status-form {
+  display: grid;
+  gap: 8px;
+}
+
+.status-form textarea {
+  min-height: 72px;
+  font: inherit;
+  border: 1px solid #bdc8d8;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.image-picker {
+  min-height: 72px;
+  display: grid;
+  gap: 6px;
+  place-items: center;
+  border: 2px dashed #aebbd0;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fafcff;
+}
+
+.timeline-item {
+  display: grid;
+  gap: 4px;
+  margin: 10px 0;
+  padding: 10px;
+  border-left: 3px solid #174c78;
+  background: #f4f7fb;
+}
+
+.status-images {
+  display: grid;
+  gap: 4px;
+}
+
+.import-form {
+  display: grid;
+  grid-template-columns: 220px 1fr 180px auto;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.search-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, 1fr)) 120px;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.message-text,
+.template-editor textarea {
+  width: 100%;
+  min-height: 160px;
+  margin: 12px 0;
+  border: 1px solid #bdc8d8;
+  border-radius: 8px;
+  padding: 12px;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+.template-editor {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid #dde4ee;
+  padding: 10px;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0;
+}

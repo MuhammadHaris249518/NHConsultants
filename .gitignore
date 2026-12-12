@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+*.log
+*.db
+*.db-*
+release/
+config.json
+NHEC_Zip_Test.zip
+test-document.pdf
+nhec.cookies

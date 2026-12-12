@@ -1,0 +1,17 @@
+<service>
+  <id>NHECService</id>
+  <name>NHEC Student Profile System</name>
+  <description>Local NHEC student profile management service</description>
+  <executable>%BASE%\node.exe</executable>
+  <arguments>%BASE%\server\dist\main.js</arguments>
+  <workingdirectory>%BASE%\server</workingdirectory>
+  <env name="NHEC_APP_DIR" value="%BASE%" />
+  <env name="NHEC_WEB_DIR" value="%BASE%\web" />
+  <stoptimeout>15 sec</stoptimeout>
+  <startmode>Automatic</startmode>
+  <onfailure action="restart" delay="10 sec" />
+  <log mode="roll-by-size">
+    <sizeThreshold>5120</sizeThreshold>
+    <keepFiles>5</keepFiles>
+  </log>
+</service>

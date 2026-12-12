@@ -1,0 +1,6 @@
+PLACEHOLDER - AWAITING SOURCE FILE
+
+The existing 2026 Word table was not present in docs/inputs.
+NHEC must provide the original document and confirm whether the supplied text is complete.
+
+No legacy student records have been fabricated or imported.
